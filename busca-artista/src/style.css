@@ -1,0 +1,130 @@
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #111;
+  background-color: #f5f5f5;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+#app {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+header h1 {
+  margin-bottom: 0.25rem;
+}
+
+header p {
+  margin-top: 0;
+  color: #555;
+}
+
+form {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+form input {
+  flex: 1;
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+}
+
+form button {
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+header h1 {
+    color: #054c86;
+
+}
+
+.status {
+  min-height: 1.5rem;
+  color: #555;
+}
+
+.results {
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.artist-card {
+  background: #c6dff4;
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.artist-card h2 {
+    color: #054c86;
+}
+
+.artist-thumb {
+  width: 100%;
+  border-radius: 0.5rem;
+  object-fit: cover;
+  max-height: 180px;
+}
+
+.artist-meta {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.artist-bio {
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+.artist-links {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+}
+
+.artist-links .btn-icon {
+  width: 38px;
+  height: 38px;
+  background: #97aaf7;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 6px;
+  transition: 0.3s;
+}
+
+.artist-links .btn-icon img {
+  width: 22px;
+  height: 22px;
+}
+
+.artist-links .btn-icon:hover {
+  background: #4f88ff;
+  transform: translateY(-3px);
+}
+
+.fav-btn {
+  background: transparent;
+  border: none;
+  font-size: 26px;
+  cursor: pointer;
+  margin-left: auto;
+}
+
+.fav-btn:hover {
+  transform: scale(1.2);
+}
